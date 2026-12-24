@@ -1,0 +1,32 @@
+:root{color-scheme:light dark;--bg:#fff;--ink:#17302f;--soft:#50676a;--line:#d5e0dd;--band:#0f3d3e;--link:#0b6b5c}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1f20;--ink:#e6f0ed;--soft:#a5bcb8;--line:#28494a;--band:#0f3d3e;--link:#7fd6b5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--band);color:#fff}
+header>div,main,footer{max-width:1000px;margin:auto;padding-inline:20px}
+header>div{padding-block:20px 40px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;margin-bottom:36px}
+nav a{color:#fff;padding-block:10px;text-decoration:none}
+nav a:hover,nav [aria-current]{text-decoration:underline;text-underline-offset:6px}
+nav .home{display:flex;align-items:center;gap:10px;margin-right:auto;font-weight:650}
+nav img{width:36px;height:36px}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em}
+header p{margin:0;max-width:60ch;color:#cfe6df}
+main{padding-block:32px 48px}
+h2{font-size:25px;line-height:1.25;margin:44px 0 10px}
+main>h2:first-child{margin-top:8px}
+p,ol,ul{max-width:68ch}
+li{margin-block:6px}
+a{color:var(--link)}
+:focus-visible{outline:3px solid #ff8a65;outline-offset:2px}
+figure{margin:28px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+dl.boxes{display:grid;gap:12px;margin:20px 0;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+dl.boxes dt{padding:10px 12px;border-radius:6px;font-weight:600;background:#efffd6;color:#3b6314}
+dl.boxes dd{margin:6px 0 0;color:var(--soft);font-size:16px}
+dl.boxes .maybe{background:repeating-linear-gradient(135deg,#efffd6 0 8px,#fff 8px 14px)}
+dl.boxes .near{background:#fff3d6;color:#974f0c}
+dl.boxes .over{background:#ffebe9;color:#ae2a19}
+footer{border-top:1px solid var(--line);padding-block:20px 40px;color:var(--soft);font-size:15px}
+.draft{background:#ff8a65;color:#2b0f05;text-align:center;padding:8px 16px;font-weight:600}

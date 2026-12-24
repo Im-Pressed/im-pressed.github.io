@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Hours help</title>
+<meta name="description" content="See who has free hours each week, and who is overbooked, right inside Jira.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div>
+<nav aria-label="Pages">
+<a class="home" href="index.html"><img src="logo.svg" alt="">Team Hours</a>
+<a href="index.html" aria-current="page">Help</a>
+<a href="privacy.html">Privacy policy</a>
+</nav>
+<h1>Team Hours help</h1>
+<p>See who has free hours each week, and who is overbooked, right inside Jira.</p>
+</div></header>
+<main>
+
+<h2>Get started</h2>
+<ol>
+<li>In Jira, open <strong>Apps</strong>, then <strong>Team Hours</strong>.</li>
+<li>Pick a space, a saved filter or a team at the top left.</li>
+<li>If your team uses story points, enter how many hours one point is worth.</li>
+<li>Open <strong>Settings</strong> and choose your working week and country.</li>
+</ol>
+<figure><img src="grid.png" width="1840" height="900" alt="Team Hours in Jira: a list of overbooked people above a grid of each person’s free hours, week by week"><figcaption>Team Hours with invented people and work.</figcaption></figure>
+
+<h2>Read the grid</h2>
+<p>Each box shows a person’s free hours that week, then hours booked out of hours available.</p>
+<dl class="boxes">
+<div><dt>30h free</dt><dd>Green: has room</dd></div>
+<div><dt class="maybe">Up to 20h free</dt><dd>Striped: may have less room, because some work has no date or estimate</dd></div>
+<div><dt class="near">3.1h free</dt><dd>Amber: 80% or more booked</dd></div>
+<div><dt class="over">5.1h over</dt><dd>Red: overbooked</dd></div>
+</dl>
+<p>This week counts only the days that are left. Click any box to see the work behind it.</p>
+
+<h2>How hours are counted</h2>
+<ul>
+<li>The remaining estimate is used first, then the original estimate, then story points.</li>
+<li>Work with a start date and a due date is spread over the working days between them.</li>
+<li>Work with only a due date counts in the week it is due.</li>
+<li>Work in a sprint is spread over the sprint.</li>
+<li>Overdue work counts in the current week.</li>
+<li>Work with no date appears under <strong>Unscheduled</strong> and is not counted in any week.</li>
+</ul>
+
+<h2>Change someone’s hours or days off</h2>
+<p>Click a person’s name. By default everyone can edit hours and settings. A Jira admin can limit this to chosen people in <strong>Settings</strong>. Each person can always edit their own hours.</p>
+
+<h2>Put it on a dashboard</h2>
+<p>Edit a Jira dashboard, choose <strong>Add gadget</strong> or <strong>Add widget</strong>, and search for <strong>Overbooked people</strong>.</p>
+
+<h2>Common questions</h2>
+<p><strong>Why is someone missing?</strong> People appear when they have open work, or work finished in the last 30 days, in the space or filter you chose. To always show someone, add them to a team.</p>
+<p><strong>Why do two people see different totals?</strong> Team Hours only counts work that the person looking has permission to see.</p>
+<p><strong>Can Team Hours change my work items?</strong> No. It has permission to read them only.</p>
+
+<h2 id="support">Get help</h2>
+<p>Write to <a href="mailto:support@mikeoglesbee.com">support@mikeoglesbee.com</a>. We answer within two business days. Support hours are Monday to Friday, 9 AM to 5 PM US Eastern time.</p>
+</main>
+<footer>Team Hours is made by Maximized Mind LLC, doing business as Im-Pressed. <a href="mailto:support@mikeoglesbee.com">support@mikeoglesbee.com</a></footer>
+</body>
+</html>
